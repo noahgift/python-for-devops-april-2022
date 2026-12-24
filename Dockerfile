@@ -1,4 +1,4 @@
-FROM python:3.8.13-slim-buster
+FROM python:3.12-slim-bookworm
 
 RUN mkdir -p /app
 COPY . main.py /app/
