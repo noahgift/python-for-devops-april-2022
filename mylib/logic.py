@@ -5,7 +5,7 @@ from textblob import TextBlob
 def wiki(name="War Goddess", length=1):
     """This is a wikipedia fetcher"""
 
-    my_wiki = wikipedia.summary(name, length)
+    my_wiki = wikipedia.summary(name, length, auto_suggest=False)
     return my_wiki
 
 
